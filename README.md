@@ -1,8 +1,8 @@
 # Ember & Tide \u707c\u6f6e\u4e4b\u4e89
 
-[![Make.fun Bounty](https://img.shields.io/badge/make.fun-bounty-orange)](https://make.fun/c/best-card-game-20261218-0000)
-[![Built with WorkBuddy](https://img.shields.io/badge/built%20with-WorkBuddy-blue)](https://make.fun)
-[![License: MIT](https://img.shields.io/badge/license-MIT-green)](LICENSE)
+[![make.fun · best-card-game-20261218-0000](https://make.fun/badge/best-card-game-20261218-0000.svg)](https://make.fun/bounty/best-card-game-20261218-0000?utm_source=github&utm_medium=readme&utm_campaign=best-card-game-20261218-0000)
+[![rank](https://make.fun/badge/best-card-game-20261218-0000/liusdg/makefun-ember-tide/rank.svg)](https://make.fun/bounty/best-card-game-20261218-0000/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-card-game-20261218-0000)
+[![reward](https://make.fun/badge/best-card-game-20261218-0000/liusdg/makefun-ember-tide/reward.svg)](https://make.fun/bounty/best-card-game-20261218-0000?utm_source=github&utm_medium=readme&utm_campaign=best-card-game-20261218-0000)
 
 An original elemental trick-duel card game. Four suits \u2014 Ember, Tide, Gale and Stone \u2014 clash on a stone arena table. Take 5 tricks before the rival to claim the crown. The trump suit rotates every round; a trump beats any off-suit card, and matching suits compare by value.
 
